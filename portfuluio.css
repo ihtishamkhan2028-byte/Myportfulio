@@ -1,0 +1,226 @@
+  * {
+      margin: 0px;
+      padding: 0px;
+  }
+
+  body {
+      color: rgb(255, 255, 255);
+      background-color: rgb(0, 0, 33);
+      font-family: "Poppins", sans-serif;
+
+  }
+
+  nav {
+      display: flex;
+      justify-content: space-around;
+      height: 75px;
+      background-color: rgba(56, 74, 112, 0.404);
+
+  }
+
+  nav ul {
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      margin-top: 25px;
+  }
+
+  nav ul li {
+      list-style: none;
+      margin: 0px 22px;
+  }
+
+  nav ul li a {
+      text-decoration: none;
+      color: white
+  }
+
+  nav ul li a:hover {
+      color: rgb(149, 149, 230);
+      font-size: 1.02rem;
+  }
+
+  .left {
+      font-size: 1.4rem;
+      margin-top: 21px;
+  }
+
+  .firstsection {
+      display: flex;
+      justify-content: space-around;
+      align-items: center;
+      margin: 100px 0;
+  }
+
+  .firstsection>div {
+      width: 30%;
+  }
+
+  .leftsection {
+      font-size: 32px;
+      font-weight: 400.24;
+
+  }
+
+  .rightsection img {
+      width: 105%;
+      position: relative;
+  }
+
+  .purple {
+      color: rgb(175, 121, 224);
+  }
+
+  .text-gray {
+      color: gray;
+  }
+
+  #element {
+      color: rgb(175, 121, 224);
+
+  }
+
+  .secondsection {
+      max-width: 80vh;
+      margin-left: 10%;
+      height: 80vh;
+  }
+
+  .hr {
+      border: none;
+      /* remove default border */
+      height: 3px;
+      /* thickness */
+      background-color: rgb(58, 58, 160);
+      margin: 45px 55px;
+
+  }
+
+  .secondsection h1 {
+      font-size: 1.3rem;
+  }
+
+  .secondsection .box {
+      border: none;
+      /* remove default border */
+      height: 3px;
+      /* thickness */
+      background-color: rgb(255, 255, 255);
+      margin: 45px 55px;
+      width: 110vh;
+      display: flex;
+  }
+
+  .secondsection .vertical {
+      height: 60px;
+      width: 1px;
+      background-color: white;
+      margin: 0 99px;
+
+  }
+
+  .image-top {
+      width: 35px;
+      position: relative;
+      top: -38px;
+      left: -16px;
+  }
+
+  .vertical-title {
+      position: relative;
+      width: 150px;
+      top: 15px;
+      left: -55px;
+      font-size: 14px;
+  }
+
+  .desc {
+      top: 10px;
+      position: relative;
+      width: 200px;
+      font-size: 10px;
+      left: -55px;
+
+  }
+
+  footer {
+      background-color: #0b0e1a;
+  }
+
+  .footer {
+      display: flex;
+      justify-content: space-evenly;
+      padding: 23px 22px;
+  }
+
+  .footer ul {
+      list-style: none;
+      display: flex;
+      justify-content: space-evenly;
+      gap: 21px;
+  }
+
+  .footer>div {
+      width: 223px;
+  }
+
+  footer .footer-text {
+      text-align: center;
+      color: gray;
+      padding: 12px 12px;
+  }
+
+  .leftsection .btn {
+      padding: 8px;
+  }
+
+  .footer ul li a {
+      text-decoration: none;
+      color: white;
+
+  }
+
+  .footer ul li a:hover {
+      font-size: 1.0rem;
+      color: lightblue;
+  }
+
+
+
+  .led-television {
+      width: 100%;
+      height: auto;
+      display: block;
+
+  }
+
+  .rightproject {
+      width: 313px;
+      position: relative;
+      left: 40pc;
+      bottom: 5pc;
+  }
+
+  .screen-video {
+      position: absolute;
+      object-fit: cover;
+      z-index: 1;
+      width: 99%;
+      right: 0pc;
+      height: 11pc;
+
+  }
+
+  .leftprojects {
+      position: absolute;
+      right: 11pc;
+      width: 35pc;
+  }
+
+  .rightproject2 img {
+      width: 313px;
+      position: relative;
+      left: 1pc;
+      display: block;
+      height: auto;
+  }
